@@ -1,5 +1,14 @@
 repos:
 
+  - title: "CryoDA 2026: Data Assimilation for the Terrestrial Cryosphere"
+    dates:
+      start: "Nov. 16"
+      end:   "Nov. 20 2026"
+    description: >
+      Attended CryoDA 2026 at the Pyrenean Institute of Ecology (IPE-CSIC) in Jaca, Spain, focused on integrating observations with physics-based numerical models of the terrestrial cryosphere.
+      Explored Bayesian inference, hierarchical data assimilation, spatial information propagation, snow remote sensing, and synergies between machine learning and data assimilation.
+      Hands-on sessions involved the <a href="https://gmd.copernicus.org/articles/15/9127/2022/" target="_blank">Multiple Snow Data Assimilation system (MuSA)</a> and <a href="https://joss.theoj.org/papers/10.21105/joss.05059" target="_blank">TopoPyScale</a> for ensemble-based data assimilation, meteorological downscaling, numerical model coupling, and snowpack modeling.
+
   - title: "Glaciovolcanism and Hazards at Mount Rainier"
     dates:
       start: "Sep. 13"
