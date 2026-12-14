@@ -57,6 +57,18 @@ categories:
   - heading: "Non-Refereed Papers"
     pubs: 
 
+    - title: Climate Extremes, Infrastructure Risk, and Local Adaptation in Hornafjörður, Iceland
+      authors:
+      - Isabella Chittumuri
+      - Anna Margrét Sigurbergsdóttir
+      - Þorvarður Árnason
+      - Soutir Bandyopadhyay
+      year: 2026
+      venue: American Geophysical Union (AGU) Annual Meeting
+      links:
+        - text: Poster
+          url: https://ichittumuri.github.io/files/Climate_Extremes_Infrastructure_Risk_and_Local_Adaptation.pdf
+
     - title: Using Earth Observations to Evaluate Snow Variability through a Climatological Analysis to Support Ecological Monitoring in Northeast Alaska
       authors:
       - Kristin Anderson
